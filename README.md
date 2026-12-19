@@ -149,6 +149,4 @@ Role `admin` dan `operator` diatur lewat query `UPDATE` (lihat bagian [Skema Dat
 
 <div align="center">
 
-Dibuat untuk **Hands-On Lab 2 – Authentication System** · Web Framework
-
 </div>
