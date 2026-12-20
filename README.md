@@ -1,5 +1,6 @@
 <p align="center">
-# 🛒 ShopEase – Online Store
+    
+# ShopEase – Online Store
     
 ## Hands-On Lab 2 – Authentication System & Role-Based Access Control (RBAC)
 
