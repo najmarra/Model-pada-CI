@@ -10,7 +10,7 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
 
 Repositori ini berisi implementasi **Hands-On Lab (HOL) 2** pada aplikasi **ShopEase – Online Store**. Praktikum ini melanjutkan fondasi dari **HOL 1** dengan menambahkan **sistem autentikasi** (registrasi, login, logout) dan **Role-Based Access Control (RBAC)** untuk membatasi akses halaman berdasarkan peran pengguna (`admin`, `operator`, `customer`).
-</p># 
+</p>
 
 ---
 
