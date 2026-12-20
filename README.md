@@ -1,17 +1,19 @@
 <div align="center">
 
-# Hands-On Lab 2: Authentication System & RBAC
+# ShopEase – Online Store
 
-### ShopEase – Online Store
-
-**Sistem autentikasi dan Role-Based Access Control menggunakan CodeIgniter 4**
+## Hands-On Lab 2 – Authentication System & Role-Based Access Control (RBAC)
 
 ![PHP](https://img.shields.io/badge/PHP-8%2B-777BB4?logo=php&logoColor=white)
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-4-EF4223?logo=codeigniter&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-MariaDB-4479A1?logo=mysql&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?logo=bootstrap&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
+
+Repositori ini berisi implementasi **Hands-On Lab (HOL) 2** pada aplikasi **ShopEase – Online Store**. Praktikum ini melanjutkan fondasi dari **HOL 1** dengan menambahkan **sistem autentikasi** (registrasi, login, logout) dan **Role-Based Access Control (RBAC)** untuk membatasi akses halaman berdasarkan peran pengguna (`admin`, `operator`, `customer`).
 
 </div>
+
+
 
 ---
 
